@@ -1,7 +1,7 @@
 import { createBrowserRouter } from "react-router";
 import RootLayout from "../../layouts/RootLayout";
 import HomePage from "../../pages/home/HomePage";
-import CurriculumPage from "../../pages/curriculum/CurriculumPage";
+import CurriculumPage from "../../features/curriculum/pages/CurriculumPage";
 import ProgressPage from "../../pages/progress/ProgressPage";
 
 const router=createBrowserRouter([
@@ -24,6 +24,11 @@ const router=createBrowserRouter([
             }
         ]
     
+    },
+    {
+        path:'/curriculum',
+        element:<CurriculumPage/>
     }
+
 ])
 export default router
