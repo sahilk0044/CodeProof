@@ -8,6 +8,10 @@ function LessonCard({ lesson }: LessonCardProps) {
     return (
         <div>
             <h2>{lesson.title}</h2>
+            
+            
+            
+            
         </div>
     );
 }
