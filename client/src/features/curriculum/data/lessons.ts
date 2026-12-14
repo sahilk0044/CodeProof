@@ -13,7 +13,7 @@ export const lessons: Lesson[] = [
     codeExamples: ["Basic JSX", "Expressions", "Attributes"],
     commonMistakes: [],
     summary: "",
-    microChallenge: "Create a component displaying your name and profession.",
+    microChallenge: {title:"Create a component displaying your name and profession.",description:""},
     mainChallenge: "Create a reusable Profile Card using JSX.",
   },
   {
@@ -28,7 +28,7 @@ export const lessons: Lesson[] = [
     codeExamples: [""],
     commonMistakes: [],
     summary: "",
-    microChallenge: "",
+    microChallenge:{ title:"",description:""},
     mainChallenge: "",
   },
   {
@@ -43,7 +43,7 @@ export const lessons: Lesson[] = [
     codeExamples: [""],
     commonMistakes: [],
     summary: "",
-    microChallenge: "",
+    microChallenge:{ title:"",description:""},
     mainChallenge: "",
   },
   {
@@ -58,7 +58,7 @@ export const lessons: Lesson[] = [
     codeExamples: [""],
     commonMistakes: [],
     summary: "",
-    microChallenge: "",
+     microChallenge:{ title:"",description:""},
     mainChallenge: "",
   },
   {
@@ -73,7 +73,7 @@ export const lessons: Lesson[] = [
     codeExamples: [""],
     commonMistakes: [],
     summary: "",
-    microChallenge: "",
+    microChallenge:{ title:"",description:""},
     mainChallenge: "",
   },
   {
@@ -84,7 +84,7 @@ export const lessons: Lesson[] = [
     codeExamples: [""],
     commonMistakes: [],
     summary: "",
-    microChallenge: "",
+    microChallenge:{ title:"",description:""},
     mainChallenge: "",
   },
   {
@@ -95,7 +95,7 @@ export const lessons: Lesson[] = [
     codeExamples: [""],
     commonMistakes: [],
     summary: "",
-    microChallenge: "",
+    microChallenge:{ title:"",description:""},
     mainChallenge: "",
   },
   {
@@ -106,7 +106,7 @@ export const lessons: Lesson[] = [
     codeExamples: [""],
     commonMistakes: [],
     summary: "",
-    microChallenge: "",
+     microChallenge:{ title:"",description:""},
     mainChallenge: "",
   },
   {
@@ -117,7 +117,7 @@ export const lessons: Lesson[] = [
     codeExamples: [""],
     commonMistakes: [],
     summary: "",
-    microChallenge: "",
+    microChallenge:{ title:"",description:""},
     mainChallenge: "",
   },
   {
@@ -128,7 +128,7 @@ export const lessons: Lesson[] = [
     codeExamples: [""],
     commonMistakes: [],
     summary: "",
-    microChallenge: "",
+    microChallenge:{ title:"",description:""},
     mainChallenge: "",
   },
 ];

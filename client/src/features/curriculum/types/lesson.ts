@@ -9,6 +9,9 @@ export type Lesson = {
   codeExamples: string[];
 commonMistakes: string[];
 summary: string;
-microChallenge: string;
+microChallenge: {
+    title: string;
+    description: string;
+};
 mainChallenge: string;
 };
