@@ -9,9 +9,11 @@ export type Lesson = {
   codeExamples: string[];
 commonMistakes: string[];
 summary: string;
-microChallenge: {
+difficulty: "Beginner" | "Intermediate" | "Advanced";
+duration:string;
+practiceChallenge: {
     title: string;
     description: string;
-};
-mainChallenge: string;
+    starterCode: string;
+}
 };
