@@ -63,9 +63,10 @@ const handleComplete = () => {
         title={lesson.practiceChallenge.title}
         description={lesson.practiceChallenge.description}
         starterCode={lesson.practiceChallenge.starterCode}
+        learningObjectives={lesson.learningObjectives}
       />
       <LessonSummary />
-      <div>AI Feedback</div>
+     
       <div className="flex gap-6">
       {currentLesson > 1 && (
   <button onClick={() => navigate(`/lesson/${previousLesson}`)}>

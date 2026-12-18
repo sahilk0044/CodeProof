@@ -145,6 +145,6 @@ export const lessons: Lesson[] = [
     summary: "",
     difficulty:"Beginner",
     duration:"20 min",
-    practiceChallenge: { title: "", description: "", starterCode: "" },
+    practiceChallenge: { title: "", description: "", starterCode: ""},
   },
 ];
